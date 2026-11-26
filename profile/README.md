@@ -8,9 +8,12 @@ El proyecto se dividió en dos repositorios:
  
 | Repositorio | Contenido |
 |---|---|
-| **Documentación-VC** | Documentación del proyecto correspondiente a la metodología CRISP-DM |
-| **Modelos_BCS** | Código de los modelos |
-| **Vacones_Backend** | Backend de la aplicación |
+| [**Documentación-VC**](https://github.com/Vacones/Documentation-VC) | Documentación del proyecto correspondiente a la metodología CRISP-DM |
+| [**Modelos_BCS**](https://github.com/Vacones/Modelos_BCS) | Código de los modelos |
+| [**Vacones_backend**](https://github.com/Vacones/Vacones-backend) | Backend de la aplicación |
+| [**Android**](https://github.com/Vacones/Android) | Aplicación Android |
+| [**Vacones_Frontend**](https://github.com/Vacones/Vacones-Frontend) | Aplicación iOS |
+| [**Evidencias_BigData**](https://github.com/Vacones/Evidencias_BigData) | Evidencia grupal e individual del Módulo 6: Big Data |
  
 ### Documentación
  
