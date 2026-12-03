@@ -14,8 +14,9 @@ El proyecto se dividió en dos repositorios:
 | [**Modelos_BCS**](https://github.com/Vacones/Modelos_BCS) | Código de los modelos |
 | [**Vacones_backend**](https://github.com/Vacones/Vacones-backend) | Backend de la aplicación |
 | [**Android**](https://github.com/Vacones/Android) | Aplicación Android |
-| [**Vacones_Frontend**](https://github.com/Vacones/Vacones-Frontend) | Aplicación iOS |
+| [**iOS**](https://github.com/Vacones/iOS) | Aplicación iOS |
 | [**Evidencias_BigData**](https://github.com/Vacones/Evidencias_BigData) | Evidencia grupal e individual del Módulo 6: Big Data |
+| [**Microservicio**](https://github.com/Vacones/Microservicio) | Microservicio para analizar a las vacas en la aplicación |
  
 ### Documentación
  
