@@ -3,6 +3,8 @@
 El proyecto estima la condición corporal (BCS) de vacas a partir de fotografías traseras capturadas en iPhone.
 
 **Página del proyecto:** https://vacones.github.io/Documentation-VC/ (qué hace la aplicación, cómo se midió, descarga del APK de Android y aviso de privacidad)
+
+**Plan de Valor Ganado:** https://docs.google.com/spreadsheets/d/1ZqNfubbgyAbldh54Ei35J-rivGl8psI5vl03O0GcuvM/edit?usp=sharing
  
 ## Repositorios
  
